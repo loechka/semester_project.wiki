@@ -23,7 +23,7 @@ For downloading package with game you can:
 - create python environment using: \
 python -m venv game_env \
 cd game_env \
-. bin/activate \
-- then install .whl file using command:
+. bin/activate 
+- then install .whl file using command: \
  pip install <path_to_whl_file>
 - finally run installed package using python -m app
