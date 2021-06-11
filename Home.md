@@ -17,3 +17,8 @@ There are 2 game modes:
 You can choose character, game mode and also interface language in settings.
 
 Detailed documentation on classes can be found in build\html after running >doit html.
+
+For downloading package with game you can:
+- create python environment using python3 -m venv
+- then install .whl file using command pip install <path_to_whl_file>
+- finally run installed package using python -m app
