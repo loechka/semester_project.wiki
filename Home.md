@@ -26,4 +26,5 @@ cd game_env \
 . bin/activate 
 - then install .whl file using command: \
  pip install <path_to_whl_file>
-- finally run installed package using python -m app
+- finally run installed package with:\
+ python -m app
