@@ -21,7 +21,7 @@ Detailed documentation on classes can be found in build\html after running >doit
 For downloading package with game you can:
 - run command doit wheel, you will receive .whl file in distress folder
 - create python environment using:
-python -m venv game_env
+python -m venv game_env \
 cd game_env
 . bin/activate
 - then install .whl file using command:
