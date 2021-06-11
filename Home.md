@@ -16,6 +16,4 @@ There are 2 game modes:
 
 You can choose character, game mode and also interface language in settings.
 
-To run the game: >python Game
-
 Detailed documentation on classes can be found in build\html after running >doit html.
